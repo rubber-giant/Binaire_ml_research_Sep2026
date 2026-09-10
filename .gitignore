@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtualenv
+.venv/
+
+# Raw scrape cache (regenerable with task2-lexaloffle-scraper/scrape.py)
+task2-lexaloffle-scraper/cache/
+
+# Secrets
+.env
+
+# OS
+.DS_Store

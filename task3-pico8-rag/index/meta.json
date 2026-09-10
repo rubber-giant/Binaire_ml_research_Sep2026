@@ -1,0 +1,7 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "records": 2793,
+  "games": 100,
+  "dim": 384,
+  "source_csv": "/home/kalki/assessment/task2-lexaloffle-scraper/output/games.csv"
+}
